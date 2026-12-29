@@ -14,12 +14,12 @@ Based in Sana'a, Yemen.
 ## Experience
 
 ### Systems Protection Trainee — DeepSafer, Sana'a, Yemen
-*November 2026 – Present*
+*24 November – 23 December 2026 (30 days)*
 
-- Develop practical systems-protection projects, applying software development, Windows security, testing, and technical documentation skills.
-- Build Windows security tooling in Rust, including command-line tools and a Windows service.
-- Test solutions end to end in a VirtualBox Windows virtual machine.
-- Prepare standalone packages and user documentation so projects can be installed and tested independently.
+- Completed a full month (30 days) of systems-protection training, developing practical projects and applying software development, Windows security, testing, and technical documentation skills.
+- Built Windows security tooling in Rust, including command-line tools and a Windows service.
+- Tested solutions end to end in a VirtualBox Windows virtual machine.
+- Prepared standalone packages and user documentation so projects can be installed and tested independently.
 
 ## Project
 
